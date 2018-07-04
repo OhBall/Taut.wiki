@@ -8,7 +8,7 @@
   * Components: 
     * Navigation Elements (search, activity, starred items)
     * Information elements
-      * State: selected chat / channel
+      * State: selected chat / channel [:id]
 
 ## Main Page
   * Left Sidebar
@@ -19,24 +19,26 @@
       * Channels List
         * State: Channel[:id]
         * Channel List-Element
-          * State: Channel[:id, :name]
+          * State: Channel[:id]
     * Direct Messages Container
       * Direct Messages List
         * State: users opened dm's
         * Direct Messages List-Element
-          * DMConvo[recipient]
+          * DMConvo[:id]
     * State: selected chat/channel
   * Live Chat
-    * State: selected chat/channel [:id]
+    * State: selected chat/channel [:id] (Passed down to all children)
     * Messages Container
       * Messages for Date List
         * Message List-Item
+          * State: message[:id] 
     * Message Form 
-      * * State: selected chat/channel [:id], current_user[:id]
+      * State: current_user[:id]
   
 ![Main Page Wireframe](https://imgur.com/BZ8qsi4.png)
 
 ## Create Channel Form
+  * Workspace[:id]
   * Escape Button (returns to Main Page)
   * Create Channel Form
 ![Create Channel Wireframe](https://imgur.com/aUz1XC3.png)
@@ -46,5 +48,7 @@
   * Create DM Form
     * Search Bar
     * Suggestions List
+      * State: Workspace.users
       * Suggestions List-Items
+        * user[:id] 
 ![Start DMs wireframe](https://imgur.com/LpYRvjJ.png)
