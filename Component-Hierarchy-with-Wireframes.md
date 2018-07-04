@@ -13,12 +13,20 @@
 ## Main Page
   * Left Sidebar
     * Workspace Information
+      * State: workspace[:id]
     * Channels Container
+      * State: workspace[:id]
       * Channels List
+        * State: Channel[:id]
         * Channel List-Element
+          * State: Channel[:id, :name]
     * Direct Messages Container
       * Direct Messages List
+        * State: users opened dm's
         * Direct Messages List-Element
+          * DMConvo[recipient]
+    * Props: 
+    * State: selected chat/channel
   * Live Chat
     * Messages Container
       * Messages for Date List
