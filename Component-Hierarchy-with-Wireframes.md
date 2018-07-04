@@ -34,4 +34,8 @@
 
 ## Start Direct Messages Form
   Same view as Create Channel Form, but with different form contents
+  * Create DM Form
+    * Search Bar
+    * Suggestions List
+      * Suggestions List-Items
 ![Start DMs wireframe](https://imgur.com/LpYRvjJ.png)
