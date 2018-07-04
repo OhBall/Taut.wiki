@@ -19,4 +19,4 @@ Pixel-perfect clone of the slack messenger.
    * Users can remove DM conversations from their sidebar, but if conversation is restarted, old messages persist.
 7. Teams or multi-person DM
    * Users can create multi-person DM's
-   * multi-person DM's function similarly to DM's, but 3+ users can participate.
+   * Multi-person DM's function similarly to DM's, but 3+ users can participate.
