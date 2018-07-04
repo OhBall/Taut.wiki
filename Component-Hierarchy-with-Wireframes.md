@@ -25,13 +25,14 @@
         * State: users opened dm's
         * Direct Messages List-Element
           * DMConvo[recipient]
-    * Props: 
     * State: selected chat/channel
   * Live Chat
+    * State: selected chat/channel [:id]
     * Messages Container
       * Messages for Date List
         * Message List-Item
     * Message Form 
+      * * State: selected chat/channel [:id], current_user[:id]
   
 ![Main Page Wireframe](https://imgur.com/BZ8qsi4.png)
 
