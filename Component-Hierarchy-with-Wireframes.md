@@ -2,11 +2,19 @@
   * App
     * Top NavBar
     * Main Page
+    * Left Sidebar
+
+## NavBar
+  * Components: 
+    * Navigation Elements (search, activity, starred items)
+    * Information elements
+      * State: selected chat / channel
 
 ## Main Page
 ![Main Page Wireframe](https://imgur.com/BZ8qsi4.png)
 
 ## Create Channel Form
+
 ![Create Channel Wireframe](https://imgur.com/aUz1XC3.png)
 
 ## Start Direct Messages Form
