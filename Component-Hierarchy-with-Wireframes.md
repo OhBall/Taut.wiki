@@ -12,7 +12,19 @@
 
 ## Main Page
   * Left Sidebar
-    * Navbar
+    * Workspace Information
+    * Channels Container
+      * Channels List
+        * Channel List-Element
+    * Direct Messages Container
+      * Direct Messages List
+        * Direct Messages List-Element
+  * Live Chat
+    * Messages Container
+      * Messages for Date List
+        * Message List-Item
+    * Message Form 
+  
 ![Main Page Wireframe](https://imgur.com/BZ8qsi4.png)
 
 ## Create Channel Form
