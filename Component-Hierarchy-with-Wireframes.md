@@ -4,10 +4,10 @@
     * Main Page
 
 ## Main Page
-![Main Page Wireframe](https://imgur.com/BZ8qsi4)
+![Main Page Wireframe](https://imgur.com/BZ8qsi4.png)
 
 ## Create Channel Form
-![Create Channel Wireframe](https://imgur.com/aUz1XC3)
+![Create Channel Wireframe](https://imgur.com/aUz1XC3.png)
 
 ## Start Direct Messages Form
-![Start DMs wireframe](https://imgur.com/LpYRvjJ)
+![Start DMs wireframe](https://imgur.com/LpYRvjJ.png)
