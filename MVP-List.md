@@ -21,4 +21,5 @@ Pixel-perfect clone of the slack messenger.
    * Adequate and appropriate seeds to demonstrate the feature
 
 Bonus: Search Messages
+
 Bonus: Notifications
