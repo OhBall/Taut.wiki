@@ -20,4 +20,3 @@ Pixel-perfect clone of the slack messenger.
 7. Teams or multi-person DM
    * Users can create multi-person DM's
    * multi-person DM's function similarly to DM's, but 3+ users can participate.
-   * Adequate and appropriate seeds to demonstrate the feature
