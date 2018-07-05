@@ -59,6 +59,8 @@ private?    | boolean   | not null
 - has_many :messages, as :conversation
 - has_many :permissions
 - has_many :permitted_users, through :permissions
+- has_many :subscriptions, as :conversation
+- has_many :subscribed_users, through :subscriptions
 
 
 ## permissions (joins table)
@@ -79,3 +81,4 @@ id          | integer   | not null, primary key
 
 - has_many :messages, as :conversation
 - has_many :subscriptions, as :conversation
+- has_many :subscribed_users, through :subscriptions
