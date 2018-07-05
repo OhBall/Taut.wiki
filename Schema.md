@@ -15,6 +15,7 @@ username    | string    |
 img_url     | string    | not_null (w/ default)
 password_digest | string | not_null
 session_token | string  | not null, unique, indexed
+
 has_many :messages
 has_many :permissions
 has_many :permitted_channels through :permissions
@@ -25,6 +26,7 @@ Column Name | Data Type | Details
 id          | integer   | not null, primary key
 body        | string    | not null
 user_id     | integer   | not null, indexed
+
 conversation_id | integer | not null, polymorphic association, indexed
 conversation_type | string | not null, polymorphic assocation
 
