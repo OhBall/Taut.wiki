@@ -16,22 +16,29 @@ img_url     | string    | not_null (w/ default)
 password_digest | string | not_null
 session_token | string  | not null, unique, indexed
 
-has_many :messages
-has_many :permissions
-has_many :permitted_channels through :permissions
+- has_many :messages
+- has_many :permissions
+- has_many :permitted_channels through :permissions
 
 ## messages
-Column Name | Data Type | Details
-------------|-----------|---------
-id          | integer   | not null, primary key
-body        | string    | not null
-user_id     | integer   | not null, indexed
+Column Name       | Data Type | Details
+------------------|-----------|---------
+id                | integer   | not null, primary key
+body              | string    | not null
+user_id           | integer   | not null, indexed
+conversation_id   | integer   | not null, polymorphic association, indexed
+conversation_type | string    | not null, polymorphic association
 
-conversation_id | integer | not null, polymorphic association, indexed
-conversation_type | string | not null, polymorphic assocation
+- belongs_to :conversation, polymorphic: true
+- belongs_to :user
 
-belongs_to :conversation, polymorphic: true
-
+## subscriptions
+Column Name       | Data Type | Details
+------------------|-----------|---------
+id                | integer   | not null, primary key
+user_id           | integer   | not null
+conversation_id   | integer   | not null, polymorphic association, indexed
+conversation_type | string    | not null, polymorphic association
 
 ## channels
 Column Name | Data Type | Details
@@ -40,9 +47,9 @@ id          | integer   | not null, primary key
 name        | string    | not null
 private?    | boolean   | not null
 
-has_many :messages
-has_many :permissions
-has_many :permitted_users through :permissions
+- has_many :messages as :conversation
+- has_many :permissions
+- has_many :permitted_users through :permissions
 
 ## permissions
 Column Name | Data Type | Details
@@ -50,8 +57,9 @@ Column Name | Data Type | Details
 id          | integer   | not null, primary key
 channel_id  | integer   | not null, indexed
 user_id     | integer   | not null, indexed
-belongs_to :user 
-belongs_to :channel
+
+- belongs_to :user 
+- belongs_to :channel
 
 ## direct_messages
 Column Name | Data Type | Details
