@@ -35,7 +35,7 @@
     * Message Form 
       * State: current_user[:id]
   
-![Main Page Wireframe](https://imgur.com/BZ8qsi4.png)
+![Main Page Wireframe](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C6a400b4a362749a89dc279efa959271a/projects/Mb3f8ddf3a1d76b15abcd3dc8474ba8791530666248824/pages/3b3d55e1a7384b0fa6ad1747f0086676/image/3b3d55e1a7384b0fa6ad1747f0086676.png)
 
 ## Create Channel Form
   * State: Workspace[:id]
