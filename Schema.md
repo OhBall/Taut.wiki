@@ -12,7 +12,7 @@ Column Name     | Data Type | Details
 ----------------|-----------|---------
 id              | integer   | not null, primary key
 email           | string    | not null, unique, indexed
-username        | string    |
+username        | string    | not null, default to email
 img_url         | string    | not_null (w/ default)
 password_digest | string | not_null
 session_token   | string  | not null, unique, indexed
