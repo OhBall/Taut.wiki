@@ -19,7 +19,9 @@ session_token   | string  | not null, unique, indexed
 
 - has_many :messages
 - has_many :permissions
-- has_many :permitted_channels through :permissions
+- has_many :permitted_channels, through :permissions
+- has_many :subscriptions
+- has_many :subscribed_conversations, through :subscriptions
 
 
 ## messages
@@ -54,9 +56,9 @@ id          | integer   | not null, primary key
 name        | string    | not null
 private?    | boolean   | not null
 
-- has_many :messages as :conversation
+- has_many :messages, as :conversation
 - has_many :permissions
-- has_many :permitted_users through :permissions
+- has_many :permitted_users, through :permissions
 
 
 ## permissions (joins table)
@@ -75,5 +77,5 @@ Column Name | Data Type | Details
 ------------|-----------|---------
 id          | integer   | not null, primary key
 
-- has_many :messages as :conversation
-- has_many :subscriptions as :conversation
+- has_many :messages, as :conversation
+- has_many :subscriptions, as :conversation
