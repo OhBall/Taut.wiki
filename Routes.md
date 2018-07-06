@@ -1,8 +1,10 @@
 #routes
 ##HTML 
-- ```GET /StaticPagesController#root ```
-##
+- `GET /StaticPagesController#root `
+##ApiEndpoints
+`GET /api/users`
+```GET
 
 ##Frontend Routes
-
+-
 '/'
