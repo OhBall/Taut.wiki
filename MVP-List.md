@@ -7,7 +7,6 @@ Pixel-perfect clone of the slack messenger.
    * Users can send messages.
    * Users can see all messages sent, and who those messages were sent by.
    * Users instantly receive messages when sent by other users.
-   * Users can reply to specific messages.
 5. Channels
    * Users can create and edit channels.
    * Users can switch between channels from the sidebar.
