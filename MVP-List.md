@@ -5,7 +5,7 @@ Pixel-perfect clone of the slack messenger.
 3. Hosting on Heroku
 4. Live chat
    * Users can send messages.
-   * Users can see all messages sent, and who those users were sent by.
+   * Users can see all messages sent, and who those messages were sent by.
    * Users instantly receive messages when sent by other users.
    * Users can reply to specific messages.
 5. Channels
