@@ -8,7 +8,12 @@
   * Components: 
     * Navigation Elements (search, activity, starred items)
     * Information elements
-      * State: selected chat / channel [:id]
+      * State: 
+        * ui[selectedConvo][convoType]
+        * ui[selectedConvo][convoId]
+
+
+
 
 ## Main Page
   * Left Sidebar
@@ -25,9 +30,13 @@
         * State: users opened dm's
         * Direct Messages List-Element
           * DMConvo[:id]
-    * State: selected chat/channel
+    * State: 
+        * ui[selectedConvo][convoType]
+        * ui[selectedConvo][convoId]
   * Live Chat
-    * State: selected chat/channel [:id] (Passed down to all children)
+    * State (Passed down to all children): 
+        * ui[selectedConvo][convoType]
+        * ui[selectedConvo][convoId]
     * Messages Container
       * Messages for Date List
         * Message List-Item
